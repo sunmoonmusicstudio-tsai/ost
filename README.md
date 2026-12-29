@@ -8,6 +8,7 @@
 | 專輯 | 網址 |
 |---|---|
 | 《恨女的逆襲》電影原聲帶 A Dance with Rainbows | https://sunmoonmusicstudio-tsai.github.io/ost/a-dance-with-rainbows/ |
+| 《窒潰》動畫原聲帶 Under Water | https://sunmoonmusicstudio-tsai.github.io/ost/under-water/ |
 
 ## 新增專輯
 
